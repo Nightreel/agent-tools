@@ -1,0 +1,23 @@
+{
+  "name": "nightreel-mcp",
+  "version": "0.1.0",
+  "private": true,
+  "description": "MCP server for owners of a home media server who use Nightreel",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "bin": { "nightreel-mcp": "dist/nightreel-mcp.mjs" },
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "test": "node tools/build.mjs --check && node --test --test-timeout=30000 test/*.test.mjs",
+    "test:lab": "node tools/build.mjs --check && node --test --test-timeout=50000 test/lab/*.lab.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/server": "2.6.0",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/client": "2.6.0",
+    "esbuild": "0.28.2"
+  }
+}

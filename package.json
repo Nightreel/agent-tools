@@ -1,0 +1,13 @@
+{
+  "name": "nightreel-agent-tools",
+  "version": "0.1.0",
+  "private": true,
+  "description": "MCP server and skills that get a Jellyfin server ready for Nightreel",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "bin": {
+    "nightreel-mcp": "mcp/dist/nightreel-mcp.mjs"
+  }
+}
